@@ -1,0 +1,1531 @@
+{
+  "h3_image_export": 1,
+  "drama": "凡人修仙传_大晋篇",
+  "exported_at": "2026-12-25T21:17:40+09:00",
+  "only_redone": false,
+  "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）、斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）、斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+  "images": [
+    {
+      "key": "dj_han_rushan",
+      "file": "dj_han_rushan.png",
+      "version": 1,
+      "seed": "5179743267225599822",
+      "image_prompt": "Picture 1 is Han Li: take from it only his face and his hair; his clothes come from the text below, leaving out the clothes, the cape and the belongings in picture 1. Draw one clean chest-up portrait in the supplied Chinese xianxia 3D animation style, filling the whole frame: the same adult Chinese man as the Han Li reference (same face, long half-tied dark hair), now dressed as an ordinary young scholar: a plain loose scholar's robe with wide sleeves, a simple cloth belt hung with two storage pouches and two spirit-beast pouches, a pale and slightly weary face; facing three-quarters toward the camera, calm expression, lips closed, plain softly lit background.",
+      "reference_keys": [
+        "dj_han_disguise"
+      ],
+      "used_in": [],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:00:48+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_curtain",
+      "file": "djr2_fm_e1_curtain.png",
+      "version": 1,
+      "seed": "2556643894950201177",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only a tall translucent blue curtain of light on a plain black background: take from it only the exact look of the rippling blue curtain of light, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the small blue shield is swelling into a tall translucent blue curtain of light rippling like water; Han Li in his disguise is a small figure behind it, hanging in mid-air with open air beneath his feet; the grassland lies a long way below. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s16",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            9
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:48:34+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_dragon",
+      "file": "djr2_fm_e1_dragon.png",
+      "version": 1,
+      "seed": "7861006481989794795",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only a translucent blood-red flood-dragon shadow coiled in a ring on a plain black background: take from it only the exact look of the translucent blood-red dragon shadow, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: a translucent blood-red flood-dragon shadow is bursting out of the talisman on the chest of Han Li in his disguise and rising above his head; he is a small figure at the bottom of the frame; open overcast sky behind. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s17",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            6
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:46:16+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_finger_close",
+      "file": "djr2_fm_e1_finger_close.png",
+      "version": 1,
+      "seed": "3991391330965622745",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level side close-up high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the raised hand of Han Li in his disguise, index and middle fingers pressed together, a point of golden light at their tips, his wide sleeve billowing in the gale; overcast sky behind. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:41:27+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_giantbugs",
+      "file": "djr2_fm_e1_giantbugs.png",
+      "version": 1,
+      "seed": "6886127697073110649",
+      "image_prompt": "Picture 1 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: a dozen huge golden beetles, each as big as a washbasin, surge out of a burst of golden light with their jaws wide, lunging at the flood of thumbnail-sized golden beetles flying at them. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:45:01+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_behind",
+      "file": "djr2_fm_e1_han_behind.png",
+      "version": 1,
+      "seed": "760559406002731475",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only translucent purple cold flame and its frost on a plain black background: take from it only the exact look of the purple cold flame and its frost crystals, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the waist up, turned three-quarters toward frame right, crystalline thumb-sized blood-red scales running from his cheeks down his neck, one small sharp horn on his forehead; the violet ice wall before him is riddled with holes, silver thread tips poking through them; his eyes cold and his lips pressed shut, one hand starting to rise; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s04",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            11
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:52:27+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_cold",
+      "file": "djr2_fm_e1_han_cold.png",
+      "version": 1,
+      "seed": "4808726493560488464",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the waist up, turned three-quarters toward frame right, his eyes cold on the far right, his hands loose at his sides; golden beetles whirl around him; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:40:43+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_finger",
+      "file": "djr2_fm_e1_han_finger.png",
+      "version": 1,
+      "seed": "1904717085002440705",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the waist up, turned three-quarters toward frame right, his eyes cold on the far right; one hand is raised before his chest in a sword seal, index and middle fingers pressed together and pointing up, a point of golden light just kindling at the fingertips; a cloud of golden beetles churns behind him; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:27:50+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_flame",
+      "file": "djr2_fm_e1_han_flame.png",
+      "version": 1,
+      "seed": "8341411517175359047",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only translucent purple cold flame and its frost on a plain black background: take from it only the exact look of the purple cold flame and its frost crystals, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the chest up, turned three-quarters toward frame right, crystalline thumb-sized blood-red scales running from his cheeks down his neck, one small sharp horn on his forehead, his mouth just opening with a purple cold glow between his lips, his eyes fixed on the right, a translucent blue curtain of light before him; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s04",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            9
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:49:06+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_frown",
+      "file": "djr2_fm_e1_han_frown.png",
+      "version": 1,
+      "seed": "3012012511985569055",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the chest up, turned three-quarters toward frame right, his brows knotted and his face darkening, his eyes fixed on the right, one hand holding a sword seal before his chest; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:45:23+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_glare",
+      "file": "djr2_fm_e1_han_glare.png",
+      "version": 1,
+      "seed": "4489233325308433663",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the chest up, side-on toward frame right, golden beetles streaming past his face, his eyes cold, two fingers raised before his chest; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:42:32+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_half",
+      "file": "djr2_fm_e1_han_half.png",
+      "version": 1,
+      "seed": "5318281202605578061",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the chest up, turned three-quarters toward frame right, crystalline thumb-sized blood-red scales running from his cheeks down his neck, one small sharp horn on his forehead, his eyes reddened and fixed on the right, blood light flickering over his body; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            6
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:46:39+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_shield",
+      "file": "djr2_fm_e1_han_shield.png",
+      "version": 1,
+      "seed": "8795180099221645746",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the waist up, turned three-quarters toward frame right, crystalline thumb-sized blood-red scales running from his cheeks down his neck, one small sharp horn on his forehead, his eyes wide on the far right; one finger points at a palm-sized round blue shield floating before him; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            9
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:31:16+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_han_talis",
+      "file": "djr2_fm_e1_han_talis.png",
+      "version": 1,
+      "seed": "6525895443462015597",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise, seen from the chest up, turned three-quarters toward frame right, his face grim and his eyes fixed on the right, one hand holding a paper talisman glowing blood-red and lifting it to his chest; open overcast sky fills the background behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            6
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:29:53+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_icewall",
+      "file": "djr2_fm_e1_icewall.png",
+      "version": 1,
+      "seed": "6450327433364830885",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only translucent purple cold flame and its frost on a plain black background: take from it only the exact look of the purple cold flame and its frost crystals, leaving out the black background. Picture 3 is a visual effect reference showing only a tall translucent blue curtain of light on a plain black background: take from it only the exact look of the rippling blue curtain of light, leaving out the black background. Picture 4 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: a wave of translucent purple cold flame spreads out in front of a tall blue curtain of light, its edges freezing into clear purple-tinted ice furred with frost crystals, an ice wall just starting to rise; Han Li in his disguise is a small figure behind the curtain. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s04",
+        "djr2_fm_fx_s16",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            9
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:49:48+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_mid",
+      "file": "djr2_fm_e1_mid.png",
+      "version": 1,
+      "seed": "2804880985195670122",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is the look reference of the holy beast: draw it with exactly this shape, size and colours. Picture 4 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 5 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level extreme wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: at the left Han Li in his disguise is a tiny figure hanging in mid-air inside a vortex of golden beetles and dozens of cyan sword shadows; about three hundred meters away at the right the holy beast floats in mid-air with the tiny figure of the Holy Maiden of Tianlan standing on its head, a spinning ring of jade-green light beside her; open grey sky fills the gap between them and the grassland lies a long way below. Exactly two people are in the frame, each shown once. The two are about 300 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "dj_tlsn_face",
+        "dj4r2_saint_beast",
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:28:59+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_mid2",
+      "file": "djr2_fm_e1_mid2.png",
+      "version": 1,
+      "seed": "2974687101362604422",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is the look reference of the holy beast: draw it with exactly this shape, size and colours. Picture 4 is a visual effect reference showing only translucent purple cold flame and its frost on a plain black background: take from it only the exact look of the purple cold flame and its frost crystals, leaving out the black background. Picture 5 is a visual effect reference showing only a tall translucent blue curtain of light on a plain black background: take from it only the exact look of the rippling blue curtain of light, leaving out the black background. Picture 6 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level extreme wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: at the right the holy beast floats in mid-air with the tiny figure of the Holy Maiden of Tianlan standing on its head before the giant upright brocade, countless fine silver threads spreading from it like a vast net toward the left, halfway across the gap; about three hundred meters away at the left Han Li in his disguise is a tiny figure behind a violet ice wall and a tall blue curtain of light; the grassland lies a long way below. Exactly two people are in the frame, each shown once. The two are about 300 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "dj_tlsn_face",
+        "dj4r2_saint_beast",
+        "djr2_fm_fx_s04",
+        "djr2_fm_fx_s16",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            10
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:51:07+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_net_high",
+      "file": "djr2_fm_e1_net_high.png",
+      "version": 1,
+      "seed": "6275715729138867408",
+      "image_prompt": "Picture 1 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A high-angle extreme wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: countless fine silver threads spread across the sky like a vast net, sweeping toward a distant violet ice wall at the left; the grassland lies far below. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            10
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:51:24+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_ots",
+      "file": "djr2_fm_e1_ots.png",
+      "version": 1,
+      "seed": "401720863575505348",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is a visual effect reference showing only translucent purple cold flame and its frost on a plain black background: take from it only the exact look of the purple cold flame and its frost crystals, leaving out the black background. Picture 4 is a visual effect reference showing only a tall translucent blue curtain of light on a plain black background: take from it only the exact look of the rippling blue curtain of light, leaving out the black background. Picture 5 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level over-the-shoulder wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim, from behind the Holy Maiden of Tianlan: her back and one shoulder fill the right foreground, and countless fine silver threads pour from the giant brocade ahead of her toward the far left; far away at the left Han Li in his disguise is a tiny figure behind a violet ice wall and a tall blue curtain of light. Exactly two people are in the frame, each shown once. The two are about 300 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "dj_tlsn_face",
+        "djr2_fm_fx_s04",
+        "djr2_fm_fx_s16",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            11
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:33:01+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_ring_big",
+      "file": "djr2_fm_e1_ring_big.png",
+      "version": 1,
+      "seed": "7263592015030946379",
+      "image_prompt": "Picture 1 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the jade-green ring plunges into the flood of golden beetles and cyan sword shadows, spinning fast and swelling in the wind, already as big as a cartwheel. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:29:25+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_ring_fly",
+      "file": "djr2_fm_e1_ring_fly.png",
+      "version": 1,
+      "seed": "4423032158292458304",
+      "image_prompt": "Picture 1 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: a jade-green ring spins from right to left across the open sky trailing jade light, halfway across the gap and growing as it spins; the grassland lies a long way below. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:43:55+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_ask",
+      "file": "djr2_fm_e1_saint_ask.png",
+      "version": 1,
+      "seed": "2338400448966927989",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, turned three-quarters toward frame left, veiled, her eyes wide on the far left, a folded brocade handkerchief resting on one open palm; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            7
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:47:22+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_doubt",
+      "file": "djr2_fm_e1_saint_doubt.png",
+      "version": 1,
+      "seed": "8393064744928772916",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, turned three-quarters toward frame left, veiled, her eyes widening on the far left, one hand lifted before her chest; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:41:05+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_drive",
+      "file": "djr2_fm_e1_saint_drive.png",
+      "version": 1,
+      "seed": "3031938208032456402",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, turned three-quarters toward frame left, veiled, her eyes cold on the far left, one arm thrust out with two fingers pointing ahead; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            10
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:50:10+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_glare",
+      "file": "djr2_fm_e1_saint_glare.png",
+      "version": 1,
+      "seed": "3582309879277737902",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, turned three-quarters toward frame left, veiled, her eyes turning cold on the far left, the hand wearing a jade-green bracelet lifted before her chest; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            3
+          ]
+        },
+        {
+          "episode": "斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:28:12+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_pouch",
+      "file": "djr2_fm_e1_saint_pouch.png",
+      "version": 1,
+      "seed": "1263022817368886868",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle medium shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the waist up, turned three-quarters toward frame left, veiled, her eyes cold on the left; one hand is slapping the bulging spirit-beast pouch at her waist, the other hand pinching a seal before her chest; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:44:39+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_push",
+      "file": "djr2_fm_e1_saint_push.png",
+      "version": 1,
+      "seed": "4659998509204311913",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, turned three-quarters toward frame left, veiled, her eyes fixed on the far left, one hand thrust forward with two fingers pinched in a seal; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:44:17+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_seal",
+      "file": "djr2_fm_e1_saint_seal.png",
+      "version": 1,
+      "seed": "5833998132275273404",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, turned three-quarters toward frame left, veiled, both hands pinching a seal before her chest, her eyes fixed on the far left, silver light flickering above her head; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            8
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:47:44+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_see",
+      "file": "djr2_fm_e1_saint_see.png",
+      "version": 1,
+      "seed": "8123732527665314170",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, facing the camera, veiled, her eyes widening at the far left with a blood-red glint reflected in them, one hand lifting to her other sleeve; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            7
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:30:16+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_shout",
+      "file": "djr2_fm_e1_saint_shout.png",
+      "version": 1,
+      "seed": "2636122147729498450",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle medium close shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the Holy Maiden of Tianlan, seen from the chest up, turned three-quarters toward frame left, veiled, her brows raised in anger and her eyes blazing at the far left; the hand wearing the jade-green bracelet is drawn back beside her shoulder, the bracelet glowing; open overcast sky fills the background behind her. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            3
+          ]
+        },
+        {
+          "episode": "斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:43:15+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_sleeve",
+      "file": "djr2_fm_e1_saint_sleeve.png",
+      "version": 1,
+      "seed": "8762439834455346458",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level side close-up high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: one hand of the Holy Maiden of Tianlan drawing a folded brocade handkerchief out of her sleeve, its silver embroidery glinting; overcast sky behind. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            7
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:47:01+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_saint_wrist",
+      "file": "djr2_fm_e1_saint_wrist.png",
+      "version": 1,
+      "seed": "5407882803565416053",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level side close-up high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: one hand and wrist of the Holy Maiden of Tianlan, a jade-green bracelet on the wrist, the fingers spreading open as a ring of jade-green light seeps out of the bracelet; overcast sky behind. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            3
+          ]
+        },
+        {
+          "episode": "斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:42:53+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_silk_big",
+      "file": "djr2_fm_e1_silk_big.png",
+      "version": 1,
+      "seed": "7119399041019114761",
+      "image_prompt": "Picture 1 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the look reference of the holy beast: draw it with exactly this shape, size and colours. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: a brocade handkerchief several zhang across stands upright in mid-air, embroidered with a huge silver silkworm whose threads glow; below it the holy beast floats in mid-air with the tiny figure of the Holy Maiden of Tianlan standing on its head. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_tlsn_face",
+        "dj4r2_saint_beast",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            8
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:30:54+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_silkworm_head",
+      "file": "djr2_fm_e1_silkworm_head.png",
+      "version": 1,
+      "seed": "6297154535404823373",
+      "image_prompt": "Picture 1 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close-up high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the head of the huge silver silkworm embroidered on the giant brocade, its eyes just flaring with silver light, its mouth starting to open. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            8
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:48:01+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_swarm_fly",
+      "file": "djr2_fm_e1_swarm_fly.png",
+      "version": 1,
+      "seed": "6553396734340724110",
+      "image_prompt": "Picture 1 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the golden beetle cloud and the cyan sword shadows sweep from left to right across the open sky, halfway across the gap, trailing gold and cyan streaks; the grassland lies a long way below. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:43:39+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_talis_close",
+      "file": "djr2_fm_e1_talis_close.png",
+      "version": 1,
+      "seed": "4905396317330361605",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close-up high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the hand of Han Li in his disguise pressing a paper talisman glowing blood-red flat against his chest, blood-red light leaking between his fingers. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            6
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:45:44+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_threads_burst",
+      "file": "djr2_fm_e1_threads_burst.png",
+      "version": 1,
+      "seed": "685409772842232572",
+      "image_prompt": "Picture 1 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level extreme close-up high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: a spray of silver light bursts from the mouth of the huge silver silkworm and starts stretching in the wind into countless fine silver threads. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            10
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:31:40+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_vortex",
+      "file": "djr2_fm_e1_vortex.png",
+      "version": 1,
+      "seed": "6312645847567448214",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: Han Li in his disguise is a small figure at the center hanging in mid-air with open air beneath his feet; the golden beetle cloud churns around him like a vast vortex and dozens of cyan sword shadows wheel about him; the grassland lies a long way below. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:41:59+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_wall_front",
+      "file": "djr2_fm_e1_wall_front.png",
+      "version": 1,
+      "seed": "5808125353679865703",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is a visual effect reference showing only translucent purple cold flame and its frost on a plain black background: take from it only the exact look of the purple cold flame and its frost crystals, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: the face of the violet ice wall, clear and glittering, the blurred shape of Han Li in his disguise visible through the ice behind it; countless silver threads rush in from the right at the wall. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "djr2_fm_fx_s04",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            11
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:51:56+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e1_wide",
+      "file": "djr2_fm_e1_wide.png",
+      "version": 1,
+      "seed": "8627058009054357610",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in his disguise: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of the Holy Maiden of Tianlan: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is the look reference of the holy beast: draw it with exactly this shape, size and colours. Picture 4 is a visual effect reference showing only a swarm of golden beetles on a plain black background: take from it only the exact look of the golden beetles, leaving out the black background. Picture 5 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level extreme wide shot high in the open sky above the endless grassland under a heavy overcast of dark slate-blue cloud, the light cold and dim: at the left Han Li in his disguise is a tiny figure hanging in mid-air with open air beneath his feet, a rolling cloud of golden beetles churning around him and dozens of cyan sword shadows swimming about him; about three hundred meters away at the right the holy beast has just halted in mid-air with the tiny figure of the Holy Maiden of Tianlan standing on its head; open grey sky fills the gap between them, and the grassland lies a long way below. Exactly two people are in the frame, each shown once. The two are about 300 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_disguise",
+        "dj_tlsn_face",
+        "dj4r2_saint_beast",
+        "djr2_fm_fx_s11",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 千步对轰（测：模式1，打斗逻辑看不看得懂、速度够不够快）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:27:12+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_arc",
+      "file": "djr2_fm_e2_arc.png",
+      "version": 1,
+      "seed": "1726550076089833086",
+      "image_prompt": "Picture 1 is a visual effect reference showing only fist-sized balls of orange-red flame on a plain black background: take from it only the exact look of the balls of flame, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot above the bare stone on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: the streak of yellow light is just reaching the spread of fist-sized balls of orange-red flame, about to meet them. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s21balls",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:39:28+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_coil",
+      "file": "djr2_fm_e2_coil.png",
+      "version": 1,
+      "seed": "3361544791276371351",
+      "image_prompt": "Picture 1 is a visual effect reference showing only a coiled serpent of orange-red flame on a plain black background: take from it only the exact look of the flame serpent, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close-up above the bare stone on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: a serpent of orange-red flame about three meters long coils round and round a streak of yellow light, the small pale-yellow fork glinting inside the light. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s21python",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            6
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:39:50+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_firecloud",
+      "file": "djr2_fm_e2_firecloud.png",
+      "version": 1,
+      "seed": "2542088951259324566",
+      "image_prompt": "Picture 1 is a visual effect reference showing only fist-sized balls of orange-red flame on a plain black background: take from it only the exact look of the balls of flame, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot above the bare stone on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: a dozen fist-sized balls of orange-red flame are rushing together into one cluster. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s21balls",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:54:17+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_fork_close",
+      "file": "djr2_fm_e2_fork_close.png",
+      "version": 1,
+      "seed": "5561439319063643056",
+      "image_prompt": "Picture 1 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level side close-up on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: the hand of Ma Yulin gripping the small pale-yellow fork, rings of yellow wind spiraling up from its prongs and glowing yellow. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:53:11+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_fork_fall",
+      "file": "djr2_fm_e2_fork_fall.png",
+      "version": 1,
+      "seed": "4529924978349629838",
+      "image_prompt": "Picture 1 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close-up on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: the dimmed small pale-yellow fork dropping toward the stone ground. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            7
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:55:28+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_han_backhands",
+      "file": "djr2_fm_e2_han_backhands.png",
+      "version": 1,
+      "seed": "8390702034872429887",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close-up from behind on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: the two hands of Han Li in a plain scholar robe clasped loosely behind his back at the small of his back, wide sleeves hanging. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            3
+          ]
+        },
+        {
+          "episode": "斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:04:06+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_han_calm",
+      "file": "djr2_fm_e2_han_calm.png",
+      "version": 1,
+      "seed": "1319494348547523535",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Han Li in a plain scholar robe, seen from the chest up, turned three-quarters toward frame right, calm, his eyes on the far right, a faint yellow glow playing over his face; the overcast sky and the pines behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            3
+          ]
+        },
+        {
+          "episode": "斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:03:44+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_han_ctrl",
+      "file": "djr2_fm_e2_han_ctrl.png",
+      "version": 1,
+      "seed": "1849712893642710950",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Han Li in a plain scholar robe, seen from the chest up, turned three-quarters toward frame right, calm, his eyes on the far right, firelight on his face, his hands clasped behind his back; the stone pavilion behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:05:11+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_han_end",
+      "file": "djr2_fm_e2_han_end.png",
+      "version": 1,
+      "seed": "957402031956852980",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Han Li in a plain scholar robe, seen from the chest up, turned three-quarters toward frame right, calm, his eyes on the far right, his arms folded behind his back; the stone pavilion and the overcast sky behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            7
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:05:33+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_han_say",
+      "file": "djr2_fm_e2_han_say.png",
+      "version": 1,
+      "seed": "6435815801780947775",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Han Li in a plain scholar robe, seen from the chest up, turned three-quarters toward frame right, his face a little pale and calm, his eyes on the far right; the stone pavilion and the overcast sky behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:02:51+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_han_shout",
+      "file": "djr2_fm_e2_han_shout.png",
+      "version": 1,
+      "seed": "5772692610815617990",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim, from behind his left shoulder: Han Li in a plain scholar robe with his face in profile toward frame right, his hands clasped behind his back at the small of his back, his eyes on the far right; the stone pavilion and the overcast sky around him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            3
+          ]
+        },
+        {
+          "episode": "斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:04:28+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_han_watch",
+      "file": "djr2_fm_e2_han_watch.png",
+      "version": 1,
+      "seed": "3573437844745061524",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Han Li in a plain scholar robe, seen from the chest up, his face in profile toward frame right, calm, his eyes on the far right, firelight flickering over his face; the overcast sky behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:04:49+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_ma_cast",
+      "file": "djr2_fm_e2_ma_cast.png",
+      "version": 1,
+      "seed": "4046056212184312435",
+      "image_prompt": "Picture 1 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: A low-angle medium close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Ma Yulin, seen from the chest up at the edge of the summit, turned three-quarters toward frame left, his narrow eyes fixed on the far left; one hand raises a small pale-yellow fork, the other pinches a seal before his chest, a wisp of yellow wind just curling around the fork; the overcast sky behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:52:49+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_ma_drive",
+      "file": "djr2_fm_e2_ma_drive.png",
+      "version": 1,
+      "seed": "4250869554777635685",
+      "image_prompt": "Picture 1 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Ma Yulin, seen from the chest up at the edge of the summit, turned three-quarters toward frame left, his narrow eyes fixed on the far left, one hand thrust forward with two fingers pinched in a seal; the overcast sky behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:53:56+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_ma_leap",
+      "file": "djr2_fm_e2_ma_leap.png",
+      "version": 1,
+      "seed": "7679824221408102629",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level wide shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: at the right Ma Yulin grips a small pale-yellow fork, his knees bending as he crouches to spring backward; far away at the left Han Li in a plain scholar robe is a tiny figure beside the stone pavilion. Exactly two people are in the frame, each shown once. The two are about 25 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:03:22+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_ma_sneer",
+      "file": "djr2_fm_e2_ma_sneer.png",
+      "version": 1,
+      "seed": "4692328145966142562",
+      "image_prompt": "Picture 1 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Ma Yulin, seen from the chest up, turned three-quarters toward frame left, his narrow eyes on the far left and a cold sneer at his mouth, a board-shaped artifact resting on one hand; pines and the overcast sky behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:37:52+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_ma_yield",
+      "file": "djr2_fm_e2_ma_yield.png",
+      "version": 1,
+      "seed": "3143184896714037608",
+      "image_prompt": "Picture 1 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium close shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: Ma Yulin, seen from the chest up at the edge of the summit, turned three-quarters toward frame left, his face pale and his narrow eyes wide on the far left, one hand raised before his chest with trembling fingers; the overcast sky behind him. Exactly one person is in the frame. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            6
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:55:11+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_mid",
+      "file": "djr2_fm_e2_mid.png",
+      "version": 1,
+      "seed": "3704078401398181238",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is a visual effect reference showing only fist-sized balls of orange-red flame on a plain black background: take from it only the exact look of the balls of flame, leaving out the black background. Picture 4 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level wide side shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: at the left Han Li in a plain scholar robe stands with his hands behind his back, a dozen fist-sized balls of orange-red flame hovering around him; about twenty meters away at the right Ma Yulin raises the small fork wrapped in a whirl of yellow wind; both are tiny figures, bare stone between them. Exactly two people are in the frame, each shown once. The two are about 25 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_mayl_face",
+        "djr2_fm_fx_s21balls",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:02:29+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_python",
+      "file": "djr2_fm_e2_python.png",
+      "version": 1,
+      "seed": "6536997079441075653",
+      "image_prompt": "Picture 1 is a visual effect reference showing only fist-sized balls of orange-red flame on a plain black background: take from it only the exact look of the balls of flame, leaving out the black background. Picture 2 is a visual effect reference showing only a coiled serpent of orange-red flame on a plain black background: take from it only the exact look of the flame serpent, leaving out the black background. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level close shot above the bare stone on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: a churning fire cloud as big as a cartwheel is stretching and changing shape, a streak of yellow light curving past beside it. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s21balls",
+        "djr2_fm_fx_s21python",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            5
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:54:49+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_release",
+      "file": "djr2_fm_e2_release.png",
+      "version": 1,
+      "seed": "6745073448676803509",
+      "image_prompt": "Picture 1 is a visual effect reference showing only a coiled serpent of orange-red flame on a plain black background: take from it only the exact look of the flame serpent, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot above the bare stone on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: the flame serpent hangs loosely coiled round the dimmed small fork. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s21python",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            7
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:40:12+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_streak",
+      "file": "djr2_fm_e2_streak.png",
+      "version": 1,
+      "seed": "1758644171527265962",
+      "image_prompt": "Picture 1 is a visual effect reference showing only fist-sized balls of orange-red flame on a plain black background: take from it only the exact look of the balls of flame, leaving out the black background. Picture 2 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level medium shot above the bare stone on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: a streak of yellow light flies from right to left, halfway across, and a dozen fist-sized balls of orange-red flame fly in a spread from the left to meet it. The frame shows the place and its objects. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "djr2_fm_fx_s21balls",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            4
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:53:34+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_whirl_far",
+      "file": "djr2_fm_e2_whirl_far.png",
+      "version": 1,
+      "seed": "8738504125810187558",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level over-the-shoulder wide shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim, from behind Han Li in a plain scholar robe: his back and one shoulder fill the left foreground; about twenty meters away at the edge of the summit Ma Yulin is a tiny figure raising the small fork, a howling whirl of yellow wind swelling around it. Exactly two people are in the frame, each shown once. The two are about 25 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            3
+          ]
+        },
+        {
+          "episode": "斗法模式测试V1 说完再出手（测：边施法边说和说完再出手，哪个好）",
+          "segments": [
+            2
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:01:52+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_fm_e2_wide",
+      "file": "djr2_fm_e2_wide.png",
+      "version": 1,
+      "seed": "192896551979689701",
+      "image_prompt": "Picture 1 is the reference portrait of Han Li in a plain scholar robe: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 2 is the reference portrait of Ma Yulin: draw this person with exactly this face, hairstyle, ornaments and costume colours. Picture 3 is the colour reference: take from it only the colour palette and the light, nothing else. Draw one new 16:9 film frame of a Chinese xianxia 3D animated series that fills the whole frame: An eye-level extreme wide shot on the small flat summit of a remote hill west of Xin'an town, a lone thatched hut and a simple stone pavilion with a bluestone table and round stone stools beside it, a few pines at the edge, distant hills all around under a heavy overcast late-autumn sky, the light cold and dim: at the left Han Li in a plain scholar robe stands beside the stone pavilion, a tiny figure; about twenty meters away at the right Ma Yulin stands holding a board-shaped artifact, also a tiny figure; bare stone and dry grass lie between them. Exactly two people are in the frame, each shown once. The two are about 25 paces apart, so the farther one is a small figure. Each named person appears once, at the size and in the position described, with lips closed. Colour and light exactly like the colour reference: heavy overcast, cold dim diffuse light, the whole frame in muted, desaturated cool blue-grey tones.",
+      "reference_keys": [
+        "dj_han_rushan",
+        "djr2_mayl_face",
+        "djr2_tone_out_pure"
+      ],
+      "used_in": [
+        {
+          "episode": "斗法模式测试V1 近距离开打（测：模式2，先手往后退开再出手）",
+          "segments": [
+            1
+          ]
+        }
+      ],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T20:01:20+09:00",
+      "note": ""
+    },
+    {
+      "key": "djr2_mayl_face",
+      "file": "djr2_mayl_face.png",
+      "version": 1,
+      "seed": "4134801298419412582",
+      "image_prompt": "A clean chest-up portrait in the supplied Chinese xianxia 3D animation style, filling the whole frame: a lean Chinese cultivator in his forties with small narrow eyes, a thin hard mouth, a neat short beard, hair in a topknot, a dark gray robe with a black enforcer sash; facing three-quarters toward the camera, calm expression, lips closed, plain softly lit background.",
+      "reference_keys": [],
+      "used_in": [],
+      "width": 1472,
+      "height": 832,
+      "drawn_at": "2026-12-25T19:19:13+09:00",
+      "note": ""
+    }
+  ]
+}
