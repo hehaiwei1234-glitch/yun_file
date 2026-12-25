@@ -40,13 +40,18 @@ def call(method, path, body=None, tries=8, timeout=600):
     err = ''
     for i in range(tries):
         try:
-            req = urllib.request.Request(API + path, data=None if body is None else json.dumps(body).encode(), headers=HEAD, method=method)
+            url = API + path if path else API.rstrip('/')  # GitHub 的接口地址末尾不能带斜杠
+            req = urllib.request.Request(url, data=None if body is None else json.dumps(body).encode(), headers=HEAD, method=method)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read() or b'{}')
         except urllib.error.HTTPError as e:
             err = f'{e.code} {e.read().decode(errors="replace")[:200]}'
-            if e.code in (401, 404):
-                sys.exit('GitHub 不认这个令牌，或令牌没有 yun_file 的写权限：' + err)
+            if e.code == 401:
+                sys.exit('GitHub 不认这个令牌（令牌错了或过期了）：' + err)
+            if e.code == 404:
+                sys.exit('GitHub 说找不到（令牌没有 yun_file 的写权限时也会这样）：' + err)
+            if e.code == 403 and 'rate limit' not in err.lower():
+                sys.exit('令牌没有写 yun_file 的权限（Contents 要设成 Read and write）：' + err)
             wait = 60 if e.code in (403, 429) else min(30, 2 ** i)
         except Exception as e:  # 网络慢、断线：等一下重试
             err, wait = str(e), min(30, 2 ** i)
